@@ -107,7 +107,3 @@ npm run dev
     •	Autenticação de utilizadores
     •	Exportação de relatórios
     •	Integração com dados reais
-
-# sales-dashboard
-# sales-dashboard
-# sales-dashboard
